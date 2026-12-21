@@ -4,11 +4,12 @@
 
 *For* [Developers](https://github.com/polis-sites/polis/blob/main/docs/README.md#building-on-polis) · [Reviewers](https://github.com/polis-sites/polis/blob/main/docs/README.md#reviewing-the-security-and-identity-design) — *About* [Relationships](https://github.com/polis-sites/polis/blob/main/docs/general/README.md#relationships) · [Content](https://github.com/polis-sites/polis/blob/main/docs/general/README.md#content) — *Kind* [Spec](https://github.com/polis-sites/polis/blob/main/docs/README.md#kinds-of-page) — *Code* [`cli-go/pkg/attestation`](https://github.com/polis-sites/polis/blob/main/cli-go/pkg/attestation) — *See also* [concept](https://github.com/polis-sites/polis/blob/main/docs/signet/concepts/assertions.md) · [recipe](https://github.com/polis-sites/polis/blob/main/docs/signet/recipes/01-make-a-claim.md)
 
-| Shape | Status |
-|---|---|
-| [The attestation record](#the-attestation-record) (`pub.polis.attestation`) | **implemented** — unreleased |
-| [The signed follow file](#the-signed-follow-file) (`pub.polis.follow`) | **implemented** — unreleased |
-| [The signed blessing list](#the-signed-blessing-list) | **implemented** — unreleased |
+**Status:** normative. Its signed bytes are **frozen** ([stability](../../spec/stability.md)). This page holds three
+formats, each released since 0.68.0:
+
+- [the attestation record](#the-attestation-record) (`pub.polis.attestation`);
+- [the signed follow file](#the-signed-follow-file) (`pub.polis.follow`);
+- [the signed blessing list](#the-signed-blessing-list).
 
 ---
 
